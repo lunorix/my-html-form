@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Form Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>College name</label>
+        <select>
+            <option>Select college</option>
+            <option> PCE, Purnea</option>
+             <option>SIT,Sitamarhi</option>
+            <option>MIT,Muzaffarpur</option>
+            <option>BCE,Bhagalpur</option>
+        </select>
+
+        <label>Branch</label>
+        <select>
+            <option>Select Branch</option>
+            <option> CSE AI</option>
+             <option> CSE </option>
+            <option>ECE</option>
+            <option>EE</option>
+        </select>
+
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number">
+
+        <label>Gender</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+            <label><input type="radio" name="gender"> Other</label>
+        </div>
+
+        <label>Course</label>
+        <select>
+            <option>Select Course</option>
+            <option>B.Tech</option>
+             <option>BE</option>
+            <option>M.TECH</option>
+            <option>MCA</option>
+        </select>
+
+        <label>Address</label>
+        <textarea rows="4" placeholder="Enter your address"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
